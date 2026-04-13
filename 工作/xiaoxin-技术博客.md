@@ -813,7 +813,15 @@ IOS developer 账号注册问题
 
 3. wifi模块，实现在app内进行wifi连接
 
-   需要copilot
+   ​	需要copilot
+
+   ​	热点名称
+
+   ​	app内的logo
+
+   ​	所有“小智”字段
+
+   ​	
 
 4. 手机验证码登录，阿里云短信服务
 
@@ -1167,21 +1175,19 @@ IOS developer 账号注册问题
 
 
 
-更新代码到App端：
+#### 3.7.1 更新代码到App端：
 
-`bash deploy/quick-deploy.sh all`
+`bash deploy/quick-deploy.sh all` 
 
-`bash deploy/quick-deploy.sh server`
+​	`bash deploy/quick-deploy.sh server` 
 
-`bash deploy/quick-deploy.sh web`
-
-
+​	 `bash deploy/quick-deploy.sh web`
 
 cd /mobile 
 
 ​	`pnpm build:app`
 
-​	`pnpm build:dev`
+​	`pnpm build:h5`
 
 
 
@@ -1196,3 +1202,38 @@ App必须连接wifi或者手机流量使用，在连接xiaozhi热点的时候，
 ![image-20260327101533944](/Users/gecko/Library/Application Support/typora-user-images/image-20260327101533944.png)
 
 ![bd81c8b1450728cbe5fc0008f8c9bbca](/Users/gecko/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/wxid_uytf8mu9njn412_8ae7/temp/RWTemp/2026-03/808c7db3ff9f2a9535f108c87d104b12/bd81c8b1450728cbe5fc0008f8c9bbca.png)
+
+
+
+
+
+
+
+### 3.8 <u>Apr 1 2026</u> D-U-N-S注册账号 && 修改App内链接wifi模块功能
+
+1. 根据苹果官方发的邮箱里面的步骤进行操作
+2. 尝试未果，问401
+
+
+
+### 3.9 UI设计重构 + 后期维护/升级
+
+#### UI
+
+1. ~~Logo,logo都设置成文件路径为`/Desktop/xiaoxin.png`的图片，注意这里本地的图片是标准的1024*1024。~~
+2. 整体颜色，风格修改成更加简约，富有年轻活力，主题为深蓝色
+3. 有交互动画，比如按钮有弹性。
+4. 取消配网页面device-config（注释前端代码）
+
+#### 升级维护
+
+1. 软件远程升级
+
+#### 版权
+
+这个项目整个都说是mit协议的项目拉下来的，考虑到版权问题
+
+
+
+
+
